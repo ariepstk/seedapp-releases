@@ -1,5 +1,5 @@
 {
-  "version": "1.4.32",
-  "notes": "Update v1.4.32: (1) Titik mulai berjarak — 1 dataset bisa dipakai banyak project (mis. 126 akun) dengan urutan berbeda: tiap project mulai dari video berbeda supaya akun tidak memposting video sama di waktu berdekatan. Settings > Umum: pilih Admin A/B/C (PC ini) + Jumlah admin. Dataset > Atur ulang titik mulai untuk project lama. (2) Hapus massal project/dataset jauh lebih cepat & tidak 'database is locked', dengan bar progres. (3) Impor project massal menampilkan progres. Fitur lain sama dengan 1.4.31.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.32/seedapp-update-1.4.32.zip"
+  "version": "1.4.33",
+  "notes": "Update v1.4.33: Upload API Shopee (ID/MY/SG) — status akun dalam bahasa biasa. Kode 100003 / 'not login' tampil 'AKUN LOGOUT — ganti cookie', kode 90309999 tampil 'AKUN DIBLOK/CAPTCHA Shopee — buka aplikasi Shopee di HP & selesaikan verifikasi, lalu ganti cookie' (kode asli di dalam kurung). Saat project berhenti '3 video gagal beruntun' alasannya disebut, dan daftar project menampilkan label merah LOGOUT / CAPTCHA sampai upload sukses berikutnya atau cookie diganti. Fitur lain sama dengan 1.4.32.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.33/seedapp-update-1.4.33.zip"
 }
