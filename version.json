@@ -1,5 +1,5 @@
 {
-  "version": "1.4.37",
-  "notes": "Update v1.4.37: Video yang sudah dihapus dari server (daftar 2.544 video, mis. konten rawan) langsung dilewati tanpa download & tanpa retry 10x - log 'LINK MATI'. Berlaku upload HP (Shopee ID/luar, TikTok), Reupload, dan Upload API. Link lain yang gagal tetap retry seperti biasa. Dataset & titik mulai tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.37/seedapp-update-1.4.37.zip"
+  "version": "1.4.38",
+  "notes": "Update v1.4.38: Proxy beda negara boleh dipakai (HP & Upload API), mis. project PH pakai proxy MY - upload tetap jalan, log hanya mencatat negaranya. Tombol Cek IP kini selalu 'Bisa dipakai' dan menyebut nama negara proxy. Proxy mati/salah format tetap ditolak.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.38/seedapp-update-1.4.38.zip"
 }
