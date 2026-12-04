@@ -1,5 +1,5 @@
 {
-  "version": "1.4.35",
-  "notes": "Update v1.4.35: Cek negara proxy kini memakai 4 database lokasi IP (ipinfo, ip-api, ipwho.is, country.is). Proxy baru yang salah terbaca negara lain di satu database (mis. proxy PH terbaca MY) tidak lagi menahan upload. Berlaku semua negara. Fitur lain tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.35/seedapp-update-1.4.35.zip"
+  "version": "1.4.36",
+  "notes": "Update v1.4.36: Similar untuk Upload API Shopee SG/MY dimatikan dan dihapus dari Settings. Keranjang Upload API SG/MY kembali 1 produk utama saja, tanpa pencarian produk lain. Similar Shopee ID (reupload) tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.36/seedapp-update-1.4.36.zip"
 }
