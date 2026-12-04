@@ -1,5 +1,5 @@
 {
-  "version": "1.4.38",
-  "notes": "Update v1.4.38: Proxy beda negara boleh dipakai (HP & Upload API), mis. project PH pakai proxy MY - upload tetap jalan, log hanya mencatat negaranya. Tombol Cek IP kini selalu 'Bisa dipakai' dan menyebut nama negara proxy. Proxy mati/salah format tetap ditolak.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.38/seedapp-update-1.4.38.zip"
+  "version": "1.4.39",
+  "notes": "Update v1.4.39: daftar link video mati kini diperbarui otomatis (diunduh saat SeedApp menyala + tiap 6 jam), tidak perlu update SeedApp lagi tiap ada video dihapus.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.39/seedapp-update-1.4.39.zip"
 }
