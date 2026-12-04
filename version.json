@@ -1,5 +1,5 @@
 {
-  "version": "1.4.33",
-  "notes": "Update v1.4.33: Upload API Shopee (ID/MY/SG) — status akun dalam bahasa biasa. Kode 100003 / 'not login' tampil 'AKUN LOGOUT — ganti cookie', kode 90309999 tampil 'AKUN DIBLOK/CAPTCHA Shopee — buka aplikasi Shopee di HP & selesaikan verifikasi, lalu ganti cookie' (kode asli di dalam kurung). Saat project berhenti '3 video gagal beruntun' alasannya disebut, dan daftar project menampilkan label merah LOGOUT / CAPTCHA sampai upload sukses berikutnya atau cookie diganti. Fitur lain sama dengan 1.4.32.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.33/seedapp-update-1.4.33.zip"
+  "version": "1.4.34",
+  "notes": "Update v1.4.34: (1) Impor project massal bisa langsung mengisi kolom Proxy, Cara (hp/api) dan Cookie — project Upload API Shopee MY/SG langsung siap tanpa dibuka satu per satu (cookie akun lain otomatis ditolak). (2) Upload API MY/SG: keranjang ditambah maks 3 produk Similar (barang sama dari toko lain); CAPTCHA dimunculkan di jendela untuk diselesaikan. (3) Sesi cookie habis -> project langsung berhenti, video kembali antrian, label LOGOUT. (4) Project Shopee luar (MY/SG/PH) memakai seluruh dataset untuk titik mulai; Shopee ID tetap dibagi per admin A/B/C. Upload HP Shopee ID tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.34/seedapp-update-1.4.34.zip"
 }
