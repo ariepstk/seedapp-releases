@@ -1,5 +1,5 @@
 {
-  "version": "1.4.39",
-  "notes": "Update v1.4.39: daftar link video mati kini diperbarui otomatis (diunduh saat SeedApp menyala + tiap 6 jam), tidak perlu update SeedApp lagi tiap ada video dihapus.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.39/seedapp-update-1.4.39.zip"
+  "version": "1.4.40",
+  "notes": "Update v1.4.40: Settings -> Sinkron Luar. Video baru Shopee SG/MY/PH masuk sendiri ke dataset (tiap 3 jam) tanpa impor ulang; video & status lama tidak berubah, produk yang dihapus tidak kembali, akun baru tidak overlap.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.40/seedapp-update-1.4.40.zip"
 }
