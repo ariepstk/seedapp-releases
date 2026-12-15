@@ -1,5 +1,5 @@
 {
-  "version": "1.4.40",
-  "notes": "Update v1.4.40: Settings -> Sinkron Luar. Video baru Shopee SG/MY/PH masuk sendiri ke dataset (tiap 3 jam) tanpa impor ulang; video & status lama tidak berubah, produk yang dihapus tidak kembali, akun baru tidak overlap.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.40/seedapp-update-1.4.40.zip"
+  "version": "1.4.41",
+  "notes": "Update v1.4.41: caption otomatis dibersihkan dari simbol seperti 【】 sebelum upload (Shopee menolak: 'Caption mengandung teks yang tidak sesuai dengan bahasa lokal'). Berlaku upload HP, Reupload, dan API.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.41/seedapp-update-1.4.41.zip"
 }
