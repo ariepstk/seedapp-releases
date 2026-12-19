@@ -1,5 +1,5 @@
 {
-  "version": "1.4.42",
-  "notes": "Update v1.4.42: (1) Upload API: video yang sudah diposting akun lain kini BOLEH diposting di akun ini (ikut aturan overlap seperti upload HP); 1 video tetap tidak diposting 2x di akun yang sama. Dulu video seperti itu dilewati dan dihitung gagal. (2) Tujuan upload baru Shopee TH (Thailand) lewat Upload API tanpa HP. Upload HP tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.42/seedapp-update-1.4.42.zip"
+  "version": "1.4.43",
+  "notes": "Update v1.4.43: Upload HP Shopee PH sementara TIDAK memakai Import Link (sedang gangguan) - produk langsung dicari lewat nama produk. Shopee SG, MY, ID dan Upload API tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.43/seedapp-update-1.4.43.zip"
 }
