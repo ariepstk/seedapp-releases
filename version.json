@@ -1,5 +1,5 @@
 {
-  "version": "1.4.43",
-  "notes": "Update v1.4.43: Upload HP Shopee PH sementara TIDAK memakai Import Link (sedang gangguan) - produk langsung dicari lewat nama produk. Shopee SG, MY, ID dan Upload API tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.43/seedapp-update-1.4.43.zip"
+  "version": "1.4.44",
+  "notes": "Update v1.4.44: (1) File video sisa upload di folder temp & shopee_api_jobs dihapus otomatis (sesudah tiap video, saat SeedApp menyala, dan tiap 1 jam). File yang sedang dipakai upload tidak disentuh. (2) Dataset -> Hapus Produk Massal kini hanya menghapus video di Antrian, Proses dan Error; yang sudah Selesai tidak disentuh.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.44/seedapp-update-1.4.44.zip"
 }
