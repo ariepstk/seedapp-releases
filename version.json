@@ -1,5 +1,5 @@
 {
-  "version": "1.4.44",
-  "notes": "Update v1.4.44: (1) File video sisa upload di folder temp & shopee_api_jobs dihapus otomatis (sesudah tiap video, saat SeedApp menyala, dan tiap 1 jam). File yang sedang dipakai upload tidak disentuh. (2) Dataset -> Hapus Produk Massal kini hanya menghapus video di Antrian, Proses dan Error; yang sudah Selesai tidak disentuh.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.44/seedapp-update-1.4.44.zip"
+  "version": "1.4.45",
+  "notes": "Update v1.4.45: tab Kloter 8 (dan seterusnya) muncul otomatis di halaman Project bila ada project dengan kloter itu. Di Tambah/Edit Project, admin bisa memilih kloter baru sendiri (8, 9, 10, dst.).",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.45/seedapp-update-1.4.45.zip"
 }
