@@ -1,5 +1,5 @@
 {
-  "version": "1.4.45",
-  "notes": "Update v1.4.45: tab Kloter 8 (dan seterusnya) muncul otomatis di halaman Project bila ada project dengan kloter itu. Di Tambah/Edit Project, admin bisa memilih kloter baru sendiri (8, 9, 10, dst.).",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.45/seedapp-update-1.4.45.zip"
+  "version": "1.4.46",
+  "notes": "Update v1.4.46: persiapan batch baru Shopee Indonesia. Akun tetap di dataset yang sekarang; pindah batch hanya sesudah disetujui pemilik. Tidak ada setelan yang perlu diubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.46/seedapp-update-1.4.46.zip"
 }
