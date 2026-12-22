@@ -1,5 +1,5 @@
 {
-  "version": "1.4.46",
-  "notes": "Update v1.4.46: persiapan batch baru Shopee Indonesia. Akun tetap di dataset yang sekarang; pindah batch hanya sesudah disetujui pemilik. Tidak ada setelan yang perlu diubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.46/seedapp-update-1.4.46.zip"
+  "version": "1.4.47",
+  "notes": "Update v1.4.47: persiapan batch baru Shopee Indonesia. Akun tetap di dataset yang sekarang; pindah batch hanya sesudah disetujui pemilik. Tidak ada setelan yang perlu diubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.47/seedapp-update-1.4.47.zip"
 }
