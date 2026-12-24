@@ -1,5 +1,5 @@
 {
-  "version": "1.4.49",
-  "notes": "Update v1.4.49: log project dan Monitor tidak hilang saat Start ulang, kosong hanya saat SeedApp (cmd) ditutup lalu dibuka lagi. Ada garis pemisah tiap Start dan total berhasil/gagal sejak SeedApp dibuka. Pesan error Upload API memakai kalimat biasa, kode aslinya di ujung.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.49/seedapp-update-1.4.49.zip"
+  "version": "1.4.50",
+  "notes": "Update v1.4.50 (Upload API): Ambil cookie yang gagal 'belum login' diperbaiki, jendela Chrome akun itu muncul dan cukup login sekali. Jeda sesudah ditolak Shopee jadi 1-5 detik. Video yang ditolak kembali ke Antrian. Baris upload sukses berwarna hijau.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.50/seedapp-update-1.4.50.zip"
 }
