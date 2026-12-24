@@ -1,5 +1,5 @@
 {
-  "version": "1.4.52",
-  "notes": "Update v1.4.52: Tombol Export Data di halaman Project. Klik Select, centang akun, lalu Export Data untuk mengunduh daftar video selesai dan error, lengkap dengan info video itu sudah dipakai berapa akun. Jangan hapus project yang akunnya kena banned sebelum diexport.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.52/seedapp-update-1.4.52.zip"
+  "version": "1.4.53",
+  "notes": "Update v1.4.53: Shopee luar (SG, MY, PH, TH) sekarang 1 video hanya untuk 1 akun, lewat API maupun HP. Video yang sudah dipakai akun lain otomatis dilewati. Kalau video baru habis, upload berhenti dan muncul pesan Video baru habis. Shopee ID dan TikTok tidak berubah. Tombol Export Data pindah ke menu Aksi.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.53/seedapp-update-1.4.53.zip"
 }
