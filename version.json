@@ -1,5 +1,5 @@
 {
-  "version": "1.4.51",
-  "notes": "Update v1.4.51 (Upload API): Pilihan profil Chrome dihapus, cukup tempel cookie dari Cookie-Editor (Export, JSON). Kalau Shopee minta CAPTCHA, jendela Chrome muncul dalam keadaan sudah login, menutup sendiri setelah selesai, lalu upload lanjut. Upload HP tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.51/seedapp-update-1.4.51.zip"
+  "version": "1.4.52",
+  "notes": "Update v1.4.52: Tombol Export Data di halaman Project. Klik Select, centang akun, lalu Export Data untuk mengunduh daftar video selesai dan error, lengkap dengan info video itu sudah dipakai berapa akun. Jangan hapus project yang akunnya kena banned sebelum diexport.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.52/seedapp-update-1.4.52.zip"
 }
