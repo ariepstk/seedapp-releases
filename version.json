@@ -1,5 +1,5 @@
 {
-  "version": "1.4.53",
-  "notes": "Update v1.4.53: Shopee luar (SG, MY, PH, TH) sekarang 1 video hanya untuk 1 akun, lewat API maupun HP. Video yang sudah dipakai akun lain otomatis dilewati. Kalau video baru habis, upload berhenti dan muncul pesan Video baru habis. Shopee ID dan TikTok tidak berubah. Tombol Export Data pindah ke menu Aksi.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.53/seedapp-update-1.4.53.zip"
+  "version": "1.4.54",
+  "notes": "Update v1.4.54: Upload API Shopee luar (SG, MY, PH, TH): posting yang hasilnya tidak pasti sekarang dicek ulang ke Shopee. Kalau ternyata tayang, otomatis berubah dari Error jadi Selesai dan ikut dihitung ke target. Pengecekan jalan saat Start dan selama upload. Shopee ID, TikTok, dan upload HP tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.54/seedapp-update-1.4.54.zip"
 }
