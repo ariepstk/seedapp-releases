@@ -1,5 +1,5 @@
 {
-  "version": "1.4.48",
-  "notes": "Update v1.4.48 (Upload API): cookie habis atau CAPTCHA -> jendela Chrome akun itu muncul sendiri, label di daftar project juga bisa diklik. Cookie bisa diambil dari profil Chrome. Upload berhenti sesudah 5x gagal (dulu 3x); ditolak Shopee = istirahat 2-4 menit lalu lanjut. Penyebab gagal kini dibedakan: cookie, CAPTCHA, ditolak, proxy, internet. Dataset: ada kotak cari di kiri tombol Select, klik 2x untuk salin.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.48/seedapp-update-1.4.48.zip"
+  "version": "1.4.49",
+  "notes": "Update v1.4.49: log project dan Monitor tidak hilang saat Start ulang, kosong hanya saat SeedApp (cmd) ditutup lalu dibuka lagi. Ada garis pemisah tiap Start dan total berhasil/gagal sejak SeedApp dibuka. Pesan error Upload API memakai kalimat biasa, kode aslinya di ujung.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.49/seedapp-update-1.4.49.zip"
 }
