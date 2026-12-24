@@ -1,5 +1,5 @@
 {
-  "version": "1.4.50",
-  "notes": "Update v1.4.50 (Upload API): Ambil cookie yang gagal 'belum login' diperbaiki, jendela Chrome akun itu muncul dan cukup login sekali. Jeda sesudah ditolak Shopee jadi 1-5 detik. Video yang ditolak kembali ke Antrian. Baris upload sukses berwarna hijau.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.50/seedapp-update-1.4.50.zip"
+  "version": "1.4.51",
+  "notes": "Update v1.4.51 (Upload API): Pilihan profil Chrome dihapus, cukup tempel cookie dari Cookie-Editor (Export, JSON). Kalau Shopee minta CAPTCHA, jendela Chrome muncul dalam keadaan sudah login, menutup sendiri setelah selesai, lalu upload lanjut. Upload HP tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.51/seedapp-update-1.4.51.zip"
 }
