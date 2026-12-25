@@ -1,5 +1,5 @@
 {
-  "version": "1.4.58",
-  "notes": "Update v1.4.58: Memperbaiki 1.4.57 yang membuat semua Upload API Shopee luar gagal (native_worker_stopped_stopped). Penyambung proxy otomatis dan cek keranjang lewat daftar video tetap ada. Shopee ID, TikTok, dan upload HP tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.58/seedapp-update-1.4.58.zip"
+  "version": "1.4.59",
+  "notes": "Update v1.4.59: Upload API Shopee luar (SG, MY, PH, TH): batas ditolak Shopee berturut-turut naik dari 5 jadi 10 kali sebelum berhenti. Kegagalan jenis lain tetap berhenti di 5. Shopee ID, TikTok, dan upload HP tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.59/seedapp-update-1.4.59.zip"
 }
