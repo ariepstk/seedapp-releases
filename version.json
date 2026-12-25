@@ -1,5 +1,5 @@
 {
-  "version": "1.4.57",
-  "notes": "Update v1.4.57: Upload API Shopee luar (SG, MY, PH, TH). Kalau proxy diam sebentar, SeedApp menyambung lagi sendiri tiap beberapa detik sampai 10 kali dan melanjutkan dari langkah yang putus, tidak mengulang dari awal. Keranjang sekarang dicek lewat daftar video akun, jadi tidak lagi tertulis 0 padahal keranjangnya ada. Shopee ID, TikTok, dan upload HP tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.57/seedapp-update-1.4.57.zip"
+  "version": "1.4.58",
+  "notes": "Update v1.4.58: Memperbaiki 1.4.57 yang membuat semua Upload API Shopee luar gagal (native_worker_stopped_stopped). Penyambung proxy otomatis dan cek keranjang lewat daftar video tetap ada. Shopee ID, TikTok, dan upload HP tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.58/seedapp-update-1.4.58.zip"
 }
