@@ -1,5 +1,5 @@
 {
-  "version": "1.4.55",
-  "notes": "Update v1.4.55: Log upload Shopee luar lebih rapi. Video yang sudah dihapus dari server dilewati sejak awal: tidak masuk Error dan tanpa jeda. Setiap kegagalan sebelum dikirim ada alasannya, dan ada peringatan kalau keranjang belum terbaca. Daftar Selesai dan Error: yang terbaru paling atas. Daftar Antrian Shopee luar: paling atas = diupload berikutnya, yang akan dilewati di paling bawah. Urutan upload serta Shopee ID dan TikTok tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.55/seedapp-update-1.4.55.zip"
+  "version": "1.4.56",
+  "notes": "Update v1.4.56: Buka project Shopee luar (SG, MY, PH, TH) cepat lagi, dan mulai upload lebih cepat. Formulir Edit Video Shopee luar sekarang terisi (dulu kosong), status yang diubah ikut memindah tab, dan Simpan tidak lagi mengembalikan video yang baru terbit ke Antrian. Shopee ID dan TikTok tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.56/seedapp-update-1.4.56.zip"
 }
