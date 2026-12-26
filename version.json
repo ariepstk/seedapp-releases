@@ -1,5 +1,5 @@
 {
-  "version": "1.4.59",
-  "notes": "Update v1.4.59: Upload API Shopee luar (SG, MY, PH, TH): batas ditolak Shopee berturut-turut naik dari 5 jadi 10 kali sebelum berhenti. Kegagalan jenis lain tetap berhenti di 5. Shopee ID, TikTok, dan upload HP tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.59/seedapp-update-1.4.59.zip"
+  "version": "1.4.60",
+  "notes": "Update v1.4.60: Shopee luar (SG, MY, PH, TH): menutup celah yang membuat sebagian video lama masih bisa diposting ulang oleh akun lain. Shopee ID, TikTok, dan cara upload tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.60/seedapp-update-1.4.60.zip"
 }
