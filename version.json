@@ -1,5 +1,5 @@
 {
-  "version": "1.4.60",
-  "notes": "Update v1.4.60: Shopee luar (SG, MY, PH, TH): menutup celah yang membuat sebagian video lama masih bisa diposting ulang oleh akun lain. Shopee ID, TikTok, dan cara upload tidak berubah.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.60/seedapp-update-1.4.60.zip"
+  "version": "1.4.61",
+  "notes": "Update v1.4.61: Shopee luar (SG, MY, PH, TH): sebelum upload, SeedApp mengecek lagi riwayat semua akun di PC ini, jadi video yang sudah tayang di akun lain pasti dilewati. Shopee ID, TikTok, dan cara upload tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.61/seedapp-update-1.4.61.zip"
 }
