@@ -1,5 +1,5 @@
 {
-  "version": "1.4.62",
-  "notes": "Update v1.4.62: (1) Shopee ID: video yang belum pernah diupload dihabiskan dulu, tidak lagi sama antar akun. (2) Antrian: tiap project isinya berbeda dan sama dengan yang akan diupload. Hapus video sekarang bisa pilih Project ini saja atau Semua project. (3) Video yang tombol Posting-nya sudah ditekan tidak terupload dua kali lewat Ulangi Gagal.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.62/seedapp-update-1.4.62.zip"
+  "version": "1.4.63",
+  "notes": "Update v1.4.63: (1) Shopee ID: video sisa B2/B3 dan B4 sekarang dicampur, tiap 10 video kira-kira 3 sisa dan 7 B4. Akun tidak pindah lagi, angka Selesai tidak berubah. (2) Paket Shopee ID sekarang bisa Upload API: Edit Project, Cara Upload pilih API, tempel cookies, klik Simpan. Khusus akun level 1, target 100 per hari. Bisa dikembalikan ke HP kapan saja.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.63/seedapp-update-1.4.63.zip"
 }
