@@ -1,5 +1,5 @@
 {
-  "version": "1.4.63",
-  "notes": "Update v1.4.63: (1) Shopee ID: video sisa B2/B3 dan B4 sekarang dicampur, tiap 10 video kira-kira 3 sisa dan 7 B4. Akun tidak pindah lagi, angka Selesai tidak berubah. (2) Paket Shopee ID sekarang bisa Upload API: Edit Project, Cara Upload pilih API, tempel cookies, klik Simpan. Khusus akun level 1, target 100 per hari. Bisa dikembalikan ke HP kapan saja.",
-  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.63/seedapp-update-1.4.63.zip"
+  "version": "1.4.64",
+  "notes": "Update v1.4.64: Menu Dashboard sekarang berisi stok video per negara: sisa video, berapa persen sudah diupload, dan cukup untuk berapa hari. Upload lewat HP dan API dihitung dua-duanya. Kalau sudah 90% akan muncul peringatan, tekan Salin laporan lalu kirim ke Syamsul. Cara upload tidak berubah.",
+  "zip_url": "https://github.com/ariepstk/seedapp-releases/releases/download/v1.4.64/seedapp-update-1.4.64.zip"
 }
